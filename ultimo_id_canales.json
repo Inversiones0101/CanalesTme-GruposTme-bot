@@ -1,6 +1,5 @@
 {
  "@gruposbs": [
-  "d38545bcad5f1628",
   "76f226b4d0676545",
   "ce1ad3009e704f8d",
   "e3fcc08b5ab0064a",
@@ -29,7 +28,8 @@
   "858a94d8fdec0fc4",
   "a04a9ef488041b87",
   "b27d7e9f22b023c8",
-  "7fd42d101b6d0f85"
+  "7fd42d101b6d0f85",
+  "465410754c0233ad"
  ],
  "@ravabursatil": [
   "19d2479f5ae14937",
@@ -94,7 +94,6 @@
   "d4f7c6e341cb8bff"
  ],
  "@marketbostonam": [
-  "e85a08676051025a",
   "96910003d362b063",
   "113f2cae9b39fe1b",
   "9259595aeb807b6d",
@@ -123,7 +122,8 @@
   "ab27640581194913",
   "3a62fdbb23a73635",
   "d97b28fec9882de2",
-  "bd5d702b73f1646b"
+  "bd5d702b73f1646b",
+  "c498ca434d5c67cd"
  ],
  "@canalareadeinversores": [
   "5b7c690c8daf7dac",
@@ -158,10 +158,6 @@
   "164894f8babbf633"
  ],
  "@SoloBONOS": [
-  "db68c672545ae3f5",
-  "63dbda7ae03e4f97",
-  "21896b7a95bcffef",
-  "9790be59cdfedaef",
   "e8feeb7a7e92c3bf",
   "491c0904f1b78a7f",
   "5aa9a80a0a3ed607",
@@ -187,10 +183,13 @@
   "540900314c68d2ce",
   "a7abffb7befa4c53",
   "240734c83fcfc1a8",
-  "9ea4331660f96807"
+  "9ea4331660f96807",
+  "086621f1036d0707",
+  "141c2599c0a7779f",
+  "69cdaf8d3f339074",
+  "a6ccf6c3e0625550"
  ],
  "@PortfolioPersonalInversiones": [
-  "d2c0800325f9b1e0",
   "3c7bc88b7db95a84",
   "92d24f8f0b6e81ec",
   "0844798c5391a13f",
@@ -219,7 +218,8 @@
   "12faf616a0d2155b",
   "1df97f513cdce019",
   "38c47ca5f9ecbe7b",
-  "267eca980074a2cd"
+  "267eca980074a2cd",
+  "a45e6bf7649e5dce"
  ],
  "@iolinvertironline": [
   "bc3183d6be9e39bd",
