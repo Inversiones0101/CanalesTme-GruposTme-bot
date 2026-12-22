@@ -160,11 +160,6 @@
   "c45bdfb9a7b3aecf"
  ],
  "@SoloBONOS": [
-  "92a20ce77f559dbf",
-  "8d84004ed84fa388",
-  "d9e3426c4f70a3d4",
-  "1a51d1bdc97ba824",
-  "5d6ed15cc2901c8e",
   "985ebbed0d03c8bd",
   "d5b3e100f2c10ef9",
   "fe9061687242059f",
@@ -189,7 +184,12 @@
   "5de51d41b0886870",
   "1c0a595c93a4e990",
   "d440cc16dee47245",
-  "705116a01faccc97"
+  "705116a01faccc97",
+  "5811fb490a10e1a1",
+  "b39c33961ed0a05c",
+  "9e8413fa058a9832",
+  "f07d52f234d0ea6b",
+  "b6fcb143222314a5"
  ],
  "@PortfolioPersonalInversiones": [
   "e588e50108cec054",
@@ -259,7 +259,6 @@
   "e3881a35576bbc6d"
  ],
  "@ambitoArg": [
-  "d95bc3a335bf1aac",
   "d5bdc54d8be8a8b5",
   "29e586e788ab2c48",
   "de213a8b0614f395",
@@ -288,6 +287,7 @@
   "66b862c8d6d1d8ce",
   "284273409974c86b",
   "74ceb0d2f602f079",
-  "5b0fd31a20c49209"
+  "5b0fd31a20c49209",
+  "9535b0243d63d3aa"
  ]
 }
